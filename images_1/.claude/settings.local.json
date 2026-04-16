@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node create_slideshow.js)",
+      "Bash(npm install:*)",
+      "Bash(npm root:*)",
+      "Bash(node -e \"require\\('pptxgenjs'\\)\")",
+      "Bash(NODE_PATH=/Users/aravindhan.ramak/.nvm/versions/node/v22.17.1/lib/node_modules node \"/Users/aravindhan.ramak/Developer/FY 2026/Warehouse images/images_1/create_slideshow.js\")",
+      "Bash(python3 -c ':*)",
+      "Bash(python3 '/Users/aravindhan.ramak/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/a13ef161-7c6f-4264-9961-0e0110dc0838/f8932fb0-3a23-4bd1-9fa1-f1ab44b9235e/skills/pptx/scripts/office/soffice.py' --headless --convert-to pdf 'Camera Feed 2 Linda.pptx')",
+      "Bash(python3 -m markitdown \"Camera Feed 2 Linda.pptx\")",
+      "Bash(pip3 install:*)",
+      "Bash(node -e \"const p = require\\('/Users/aravindhan.ramak/.nvm/versions/node/v22.17.1/lib/node_modules/pptxgenjs'\\); const pres = new p\\(\\); const s = pres.addSlide\\(\\); s.transition = {type:'none',advTm:1000}; console.log\\(JSON.stringify\\(s.transition\\)\\);\")",
+      "Bash(python3 /tmp/fix_timing.py)"
+    ]
+  }
+}

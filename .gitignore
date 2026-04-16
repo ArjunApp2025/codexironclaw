@@ -1,0 +1,27 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+industrial-react-ui/node_modules/
+industrial-react-ui/dist/
+
+# Generated outputs
+output/
+cam1_box_inspection_output.json
+cam2_conveyor_monitoring_output.json
+combined_live_review_output.json
+picker_performance_output.json
+industrial-react-ui/public/data/
+industrial-react-ui/public/assets/
+
+# LM Studio generated results
+lmstudio_qwen_analysis/inputs/*
+!lmstudio_qwen_analysis/inputs/README.md
+lmstudio_qwen_analysis/outputs/*
+!lmstudio_qwen_analysis/outputs/README.md
+
+# Runtime logs
+*.log

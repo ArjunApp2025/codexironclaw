@@ -1,0 +1,5 @@
+{
+  "task": "supply_chain_triage",
+  "description": "Few-shot prompt examples for triaging supply chain issue JSON files with Qwen in LM Studio.",
+  "examples": []
+}

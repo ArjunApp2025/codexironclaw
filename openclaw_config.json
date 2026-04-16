@@ -1,0 +1,21 @@
+{
+  "host": "agent4.near.ai",
+  "port": 15222,
+  "user": "stark-colt",
+  "identity_file": "",
+  "backend_host": "127.0.0.1",
+  "backend_port": 8787,
+  "remote_base_dir": "~/warehouse-images-openclaw",
+  "local_input_dir": "/Users/aravindhan.ramak/Developer/FY 2026/Warehouse images",
+  "input_files": [
+    "cam1_box_inspection_output.json",
+    "cam2_conveyor_monitoring_output.json"
+  ],
+  "result_files": [
+    "openclaw_summary.json",
+    "openclaw_cam1_findings.json",
+    "openclaw_cam2_findings.json",
+    "openclaw_report.md"
+  ],
+  "remote_agent_command": "python3 sc_agent_runner.py --input-dir '{remote_input_dir}' --output-dir '{remote_output_dir}' --request-file '{remote_request_file}'"
+}

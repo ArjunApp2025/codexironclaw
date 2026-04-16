@@ -1,0 +1,5 @@
+{
+  "task": "cam1_box_inspection",
+  "description": "Few-shot prompt examples for box inspection analysis using Qwen in LM Studio.",
+  "examples": []
+}

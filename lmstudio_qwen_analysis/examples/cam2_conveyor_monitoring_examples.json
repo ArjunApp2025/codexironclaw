@@ -1,0 +1,5 @@
+{
+  "task": "cam2_conveyor_monitoring",
+  "description": "Few-shot prompt examples for conveyor monitoring analysis using Qwen in LM Studio.",
+  "examples": []
+}
